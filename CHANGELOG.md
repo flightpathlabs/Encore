@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- `/encore report` opens a "Report a problem" window: what a bug report
+  needs (versions, Enchanting skill, related addons and any errors from
+  Encore), ready to copy, with the address to paste it into. No character
+  names, realm or gold. `/encore idea` opens the address of the shared
+  board for ideas and questions. If something goes wrong inside Encore, one
+  line in chat says so, once per session.
+
 ## 0.1.0
 
 First version.

@@ -11,4 +11,5 @@
 Init.lua
 Repeat.lua
 Disenchant.lua
+Report.lua
 Commands.lua

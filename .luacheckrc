@@ -64,6 +64,15 @@ read_globals = {
     "GameTooltip",
     "ProfessionsFrame",
     "UIErrorsFrame",
+    "debugstack",
+    "geterrorhandler",
+    "seterrorhandler",
+    "GetBuildInfo",
+    "GetLocale",
+    "GetProfessions",
+    "GetProfessionInfo",
+    "C_AddOns",
+    "date",
 
     -- Namespaced API
     "C_Container",
